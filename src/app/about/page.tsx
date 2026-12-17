@@ -11,9 +11,9 @@ import { siteConfig } from "@/config/site";
 import { absoluteUrl, createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "About RevEx — Independent Business Development Consultancy",
+  title: "About RevEx — Your Outsourced Marketing & Growth Team",
   description:
-    "RevEx Consultancy is an independent business development consultancy founded by Aritra De, working as an extension of partners' commercial teams to build meaningful B2B sales opportunities.",
+    "RevEx Consultancy, founded by Aritra De, is an outsourced marketing and growth team: a free consultation, then websites, SEO, AI automation, content, social media, video and outbound sales, managed end to end.",
   path: "/about",
 });
 
@@ -40,11 +40,10 @@ export default function AboutPage() {
         eyebrow="About RevEx"
         title={
           <>
-            Great businesses need the <span className="text-gradient-electric">right conversations</span> to
-            grow.
+            You do what you do best. <span className="text-gradient-electric">We bring the customers.</span>
           </>
         }
-        description="RevEx Consultancy is an independent business development and revenue growth consultancy working with startups, technology companies and specialised agencies across India and international markets."
+        description="RevEx Consultancy is an outsourced marketing and growth team for businesses in the US, UK, Europe and India: one partner for your website, SEO, automation, content, social media, video and outbound sales."
       >
         <CtaLink href={bookingCta.href} size="lg">
           {bookingCta.label}

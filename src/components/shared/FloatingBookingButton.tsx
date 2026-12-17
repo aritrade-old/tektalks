@@ -55,13 +55,13 @@ export function FloatingBookingButton() {
       <CalPopup
         location="floating_button"
         className="group flex h-12 items-center gap-2.5 rounded-full border border-white/10 bg-navy/95 py-2 pr-5 pl-2 text-sm font-medium text-white shadow-[0_12px_40px_-12px_rgb(11_16_32/0.7)] backdrop-blur transition hover:border-electric/50 hover:bg-navy focus-visible:ring-3 focus-visible:ring-electric/60 focus-visible:outline-none"
-        aria-label="Book a 20-minute discovery call"
+        aria-label="Book a free 20-minute consultation"
         tabIndex={visible ? undefined : -1}
       >
         <span className="flex size-8 items-center justify-center rounded-full bg-electric transition group-hover:bg-electric-400">
           <CalendarClock aria-hidden="true" className="size-4" />
         </span>
-        <span>Book a 20-Min Call</span>
+        <span>Free 20-Min Consultation</span>
       </CalPopup>
     </div>
   );

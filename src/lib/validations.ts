@@ -1,20 +1,27 @@
 import { z } from "zod";
 
 export const serviceOptions = [
+  "Website Design & Development",
+  "SEO & Advanced SEO",
+  "AI Agents & Automation",
+  "Content & Social Media",
+  "Video Editing",
   "B2B Lead Generation",
   "Cold Calling & Outbound Sales",
   "Lead Qualification",
   "Discovery Call Generation",
   "Customer Acquisition",
   "GTM & Strategic Partnerships",
+  "Personal & Gift Websites",
   "Other",
 ] as const;
 
 export const engagementOptions = [
-  "Commission-Based",
+  "Free Consultation",
+  "Done-for-You Growth",
+  "30-Day Pilot",
   "Monthly Retainer",
-  "Hybrid",
-  "Project-Based",
+  "Performance Hybrid",
   "Not Sure Yet",
 ] as const;
 
@@ -25,17 +32,19 @@ export const industryOptions = [
   "Technology Consulting",
   "IT Services & Managed Services",
   "B2B Startup",
+  "Local Business",
+  "E-commerce / D2C",
   "Professional Services",
   "Emerging Technology",
   "Other",
 ] as const;
 
 export const geographyOptions = [
-  "India",
   "North America",
   "United Kingdom & Europe",
   "Middle East",
   "Asia-Pacific",
+  "India",
   "Global / Multiple Regions",
   "Other",
 ] as const;
@@ -58,6 +67,11 @@ const optionalUrl = z
     }
   }, "Enter a valid website URL, for example example.com");
 
+/** An optional select: "" (nothing picked) or one of the listed options. */
+function optionalChoice<T extends readonly [string, ...string[]]>(options: T) {
+  return z.union([z.literal(""), z.enum(options)]).optional().default("");
+}
+
 export const contactFormSchema = z.object({
   fullName: z
     .string()
@@ -76,22 +90,15 @@ export const contactFormSchema = z.object({
     .min(2, "Please enter your company name")
     .max(120, "Company name is too long"),
   website: optionalUrl,
-  designation: z
-    .string()
-    .trim()
-    .min(2, "Please enter your designation")
-    .max(100, "Designation is too long"),
-  industry: z.enum(industryOptions, { error: "Please select your industry" }),
-  geography: z.enum(geographyOptions, { error: "Please select a target geography" }),
-  services: z
-    .array(z.enum(serviceOptions))
-    .min(1, "Select at least one service")
-    .max(serviceOptions.length),
-  engagement: z.enum(engagementOptions, { error: "Please select an engagement model" }),
+  designation: z.string().trim().max(100, "Designation is too long").optional().default(""),
+  industry: optionalChoice(industryOptions),
+  geography: optionalChoice(geographyOptions),
+  services: z.array(z.enum(serviceOptions)).max(serviceOptions.length).optional().default([]),
+  engagement: optionalChoice(engagementOptions),
   requirements: z
     .string()
     .trim()
-    .min(20, "Please share a little more detail (at least 20 characters)")
+    .min(10, "Tell us a little about what you sell and who you want to reach")
     .max(3000, "Please keep this under 3000 characters"),
 });
 

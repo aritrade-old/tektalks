@@ -10,9 +10,9 @@ import { industriesNote } from "@/config/content";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Industries — SaaS, Cybersecurity, IT Services & B2B Startups",
+  title: "Industries — Startups, Local Businesses, E-commerce & Services",
   description:
-    "RevEx Consultancy provides B2B business development and lead generation for technology-led industries including cybersecurity, SaaS, digital agencies, IT and managed services, technology consulting and B2B startups.",
+    "RevEx Consultancy runs done-for-you marketing and growth for startups, SaaS, local service businesses, e-commerce brands, professional services, agencies, IT services, education and hospitality.",
   path: "/industries",
 });
 
@@ -20,17 +20,17 @@ const approach = [
   {
     icon: Search,
     title: "Learn the market first",
-    body: "Each engagement starts by studying your category, competitors, buyers and the language they use.",
+    body: "Each engagement starts by studying your category, competitors and customers, and how they search and buy.",
   },
   {
     icon: Users,
-    title: "Map the decision-makers",
-    body: "We identify who evaluates, influences and approves purchases in your target organisations.",
+    title: "Find where customers are",
+    body: "We work out which channels your customers use, from Google and Instagram to LinkedIn and email.",
   },
   {
     icon: Compass,
-    title: "Shape the conversation",
-    body: "Outreach is built around the specific challenges your offering solves for that audience.",
+    title: "Speak their language",
+    body: "Your website, content and outreach are built around the problems you solve for that audience.",
   },
 ];
 
@@ -41,8 +41,8 @@ export default function IndustriesPage() {
         eyebrow="Industries"
         title={
           <>
-            Business development across{" "}
-            <span className="text-gradient-electric">technology-led</span> industries.
+            Growth for businesses that are{" "}
+            <span className="text-gradient-electric">great at what they do.</span>
           </>
         }
         description={industriesNote}
@@ -58,7 +58,7 @@ export default function IndustriesPage() {
             id="industry-approach-heading"
             eyebrow="How we enter a new sector"
             title="Every market is different. The discipline is the same."
-            description="RevEx positions these sectors as focus areas and areas of collaboration. We don't claim deep history in every one — we apply a consistent, research-led approach to each."
+            description="We don't claim deep history in every sector. We apply the same research-led approach to each, so your marketing fits your market."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-3">
             {approach.map(({ icon: IconComponent, title, body }) => (
@@ -71,7 +71,7 @@ export default function IndustriesPage() {
           </div>
         </div>
       </section>
-      <FinalCTA title="Selling into one of these markets?" description="Tell us what you offer and who you want to reach. We'll explore whether RevEx is the right business development partner for you." />
+      <FinalCTA title="Is your business on this list?" description="Tell us what you offer and who you want to reach. We'll show you where your next customers could come from." />
     </>
   );
 }

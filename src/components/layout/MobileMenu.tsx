@@ -65,7 +65,7 @@ export function MobileMenu() {
         </nav>
         <div className="border-t border-white/10 p-6">
           <p className="mb-4 text-sm text-steel">
-            Ready to talk? Book a {siteConfig.discoveryCallLength} discovery call.
+            Ready to talk? Book a free {siteConfig.discoveryCallLength} consultation.
           </p>
           <Link href={bookingCta.href} onClick={close} className={cn(ctaVariants({ size: "lg" }), "w-full")}>
             {bookingCta.label}

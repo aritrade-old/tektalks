@@ -6,7 +6,7 @@ export const alt = `${siteConfig.name} — ${siteConfig.tagline}`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-const stages = ["Target Prospects", "Conversations", "Qualified Opportunities", "Discovery Calls", "Customers"];
+const stages = ["Get Found", "Win Trust", "Capture Leads", "Follow Up", "Customers"];
 
 export default function OpenGraphImage() {
   return new ImageResponse(

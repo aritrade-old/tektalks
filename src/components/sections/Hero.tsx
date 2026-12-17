@@ -5,7 +5,7 @@ import { PipelineVisual } from "@/components/visuals/PipelineVisual";
 import { bookingCta } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
 
-const audiences = ["Startups", "SaaS", "Cybersecurity", "Digital agencies", "IT services"];
+const audiences = ["Startups & SaaS", "Local businesses", "E-commerce brands", "Agencies", "B2B services"];
 
 export function Hero() {
   return (
@@ -28,14 +28,14 @@ export function Hero() {
             <span className="text-gradient-electric">You Build Customers.</span>
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-pretty text-steel">
-            RevEx Consultancy helps startups, technology companies and growing businesses acquire
-            customers through strategic B2B lead generation, outbound sales, prospect qualification and
-            relationship-driven business development.
+            Your outsourced growth team. We start with a free consultation to find where your revenue is
+            leaking, then take marketing off your plate: website, SEO, AI automation, content, social
+            media, video and outbound sales, run end to end.
           </p>
 
           <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <CtaLink href={bookingCta.href} size="lg">
-              Book a 20-Minute Discovery Call
+              Book a Free Consultation
             </CtaLink>
             <CtaLink href="/services" size="lg" variant="outlineDark" icon="none">
               Explore Our Services
@@ -44,9 +44,9 @@ export function Hero() {
 
           <ul className="mt-12 grid max-w-xl gap-5 border-t border-white/10 pt-8 sm:grid-cols-3">
             {[
-              { icon: CalendarClock, term: "Discovery call", value: "20 minutes, booked online" },
-              { icon: Globe, term: "Coverage", value: "India & international" },
-              { icon: ShieldCheck, term: "Model", value: "Independent & partner-led" },
+              { icon: CalendarClock, term: "First step", value: "Free 20-min consultation" },
+              { icon: Globe, term: "Coverage", value: "US, UK, EU & India hours" },
+              { icon: ShieldCheck, term: "Then", value: "Done-for-you growth" },
             ].map(({ icon: IconComponent, term, value }) => (
               <li key={term} className="flex items-start gap-3">
                 <IconComponent aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-electric-300" />
@@ -64,7 +64,7 @@ export function Hero() {
 
       <div className="mx-auto max-w-7xl px-5 pb-16 sm:px-8">
         <div className="flex flex-col gap-4 rounded-2xl border border-white/8 bg-white/[0.02] px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm text-steel">Business development support for</p>
+          <p className="text-sm text-steel">Growth support for</p>
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
             {audiences.map((item) => (
               <li key={item} className="text-sm font-medium tracking-wide text-white/80">

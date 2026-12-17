@@ -57,8 +57,8 @@ export function Services({ detailed = false, showHeading = true, className }: Se
             <SectionHeading
               id="services-heading"
               eyebrow="Our services"
-              title="Business Development That Moves Opportunities Forward."
-              description="Six connected capabilities that cover the early and middle stages of your sales cycle — from finding the right prospects to keeping opportunities moving."
+              title="Everything You Need to Win More Customers, Handled."
+              description="Six services, one team and one point of contact. Pick one, or hand us your whole growth engine."
             />
             {!detailed ? (
               <CtaLink href="/services" variant="outlineLight" className="shrink-0">

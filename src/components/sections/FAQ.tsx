@@ -10,7 +10,7 @@ export function FAQ() {
           id="faq-heading"
           eyebrow="FAQ"
           title="Questions, Answered."
-          description="RevEx handles business development and customer acquisition. Specialised products and delivery services are provided by the respective partner companies."
+          description="Straight answers about how RevEx works, what it costs to start and what we handle for you."
           className="lg:sticky lg:top-32 lg:self-start"
         />
         <Accordion className="rounded-2xl border border-border bg-white px-2 sm:px-4">

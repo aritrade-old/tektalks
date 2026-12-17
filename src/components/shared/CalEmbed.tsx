@@ -21,7 +21,7 @@ type CalEmbedProps = {
 export function CalEmbed({
   url = siteConfig.bookingUrl,
   className,
-  title = "Schedule a 20-minute discovery call with RevEx Consultancy",
+  title = "Book a free 20-minute consultation with RevEx Consultancy",
 }: CalEmbedProps) {
   const widgetRef = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<Status>("loading");
@@ -159,7 +159,7 @@ export function CalEmbed({
         >
           <CalendarCheck aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-emerald-600" />
           <p>
-            Your discovery call is booked. Cal.com has sent the confirmation and calendar invitation to
+            Your free consultation is booked. Cal.com has sent the confirmation and calendar invitation to
             the email address you provided.
           </p>
         </div>

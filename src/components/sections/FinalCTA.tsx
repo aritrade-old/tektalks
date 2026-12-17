@@ -11,7 +11,7 @@ type FinalCTAProps = {
 
 export function FinalCTA({
   title = "Your Next Customer Could Be One Conversation Away.",
-  description = "Let's identify the right opportunities, start meaningful conversations and build a stronger customer acquisition pipeline.",
+  description = "Let's find where your revenue is hiding, then build the website, content and systems that bring customers in.",
   showContact = true,
 }: FinalCTAProps) {
   return (
@@ -26,7 +26,7 @@ export function FinalCTA({
         <div className="mx-auto max-w-3xl text-center">
           <p className="eyebrow justify-center text-electric-300">
             <CalendarClock aria-hidden="true" className="size-3.5" />
-            Book a discovery call
+            Free consultation
           </p>
           <h2
             id="final-cta-heading"
@@ -37,7 +37,7 @@ export function FinalCTA({
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-steel">{description}</p>
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <CtaLink href={bookingCta.href} size="lg">
-              Schedule Your 20-Minute Discovery Call
+              Book Your Free 20-Minute Consultation
             </CtaLink>
             {showContact ? (
               <CtaLink href="/contact" size="lg" variant="outlineDark" icon="none">

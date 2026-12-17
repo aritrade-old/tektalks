@@ -11,26 +11,26 @@ import { processSteps } from "@/config/content";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Our Approach — From First Contact to Paying Customer",
+  title: "Our Approach — From Free Consultation to Growing Revenue",
   description:
-    "How RevEx runs B2B sales development: understand, identify, connect, qualify, engage and convert. A structured outbound process from prospect research to discovery calls and follow-ups.",
+    "How RevEx works: understand, plan, build, launch, grow and improve. A clear process from a free consultation to a done-for-you marketing and growth engine.",
   path: "/approach",
 });
 
 const responsibilities = {
   revex: [
-    "Prospect research and list building",
-    "Outbound calls and outreach",
-    "Qualification against agreed criteria",
-    "Discovery-call scheduling and context handover",
-    "Follow-ups and relationship maintenance",
+    "Free consultation and growth plan",
+    "Website, SEO and automation builds",
+    "Content, social media and video editing",
+    "Outbound sales and lead follow-up, if included",
+    "Regular reporting and improvements",
   ],
   client: [
-    "Product knowledge, positioning input and collateral",
-    "Running discovery calls and demos",
-    "Proposals, pricing and commercial negotiation",
-    "Contracting and closing the deal",
-    "Delivering the product or service",
+    "Knowledge of your business, customers and offers",
+    "Quick feedback and approvals",
+    "Access to accounts and brand assets",
+    "Handling the enquiries and sales we bring in",
+    "Delivering great service to your customers",
   ],
 };
 
@@ -41,8 +41,8 @@ export default function ApproachPage() {
         eyebrow="Our approach"
         title={
           <>
-            A structured path from first contact to{" "}
-            <span className="text-gradient-electric">paying customer.</span>
+            A clear path from free consultation to{" "}
+            <span className="text-gradient-electric">growing revenue.</span>
           </>
         }
         description="Six steps, applied consistently across every engagement. Explore each stage below to see what RevEx does and what you can expect."
@@ -88,8 +88,8 @@ export default function ApproachPage() {
           <SectionHeading
             id="collab-heading"
             eyebrow="A collaborative model"
-            title="Closing is a team effort."
-            description="RevEx supports the journey towards closure, but final outcomes depend on the client's offering, pricing, sales process and delivery capabilities. Here is how responsibilities are typically shared."
+            title="Growth is a team effort."
+            description="We handle the marketing and growth work end to end. You stay close to it and keep doing what you do best. Here is how responsibilities are typically shared."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {[

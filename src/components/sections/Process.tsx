@@ -15,8 +15,8 @@ export function Process({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) {
           as={headingAs}
           tone="dark"
           eyebrow="Our approach"
-          title="From First Contact to Paying Customer."
-          description="A structured, six-step engagement that turns your target market into qualified conversations and discovery calls."
+          title="From Free Consultation to Growing Revenue."
+          description="Six clear steps, from understanding your business to running and improving your growth engine every month."
         />
         <div className="mt-14">
           <ProcessTimeline steps={processSteps} />

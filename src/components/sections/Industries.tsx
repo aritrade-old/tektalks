@@ -20,7 +20,7 @@ export function Industries({ showHeading = true, showLink = true, className }: I
             <SectionHeading
               id="industries-heading"
               eyebrow="Industries"
-              title="Business Development Across Technology-Led Industries."
+              title="Growth for Businesses That Are Great at What They Do."
               description={industriesNote}
             />
             {showLink ? (

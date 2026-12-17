@@ -6,27 +6,27 @@ import { siteConfig } from "@/config/site";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Book a 20-Minute Discovery Call",
+  title: "Book a Free 20-Minute Consultation",
   description:
-    "Schedule a 20-minute discovery call with RevEx Consultancy. Discuss B2B lead generation, outbound sales and business development support for your startup, SaaS or technology business.",
+    "Book a free, no-obligation 20-minute consultation with RevEx Consultancy. We review your website, marketing and sales, find where revenue is leaking and suggest quick wins.",
   path: "/book-a-call",
 });
 
 const agenda = [
   {
     icon: Target,
-    title: "What you're building",
-    body: "Your product or service, value proposition and current stage.",
+    title: "Your business today",
+    body: "What you sell, who buys it, and how customers find you now.",
   },
   {
     icon: MessageSquare,
-    title: "Who you want to reach",
-    body: "Target industries, geographies and decision-makers.",
+    title: "Where revenue is leaking",
+    body: "Your website, marketing and sales process, and where leads slip away.",
   },
   {
     icon: CalendarCheck,
-    title: "Where you need support",
-    body: "Lead generation, outreach, qualification, meetings or follow-ups — and which engagement model could fit.",
+    title: "Quick wins and next steps",
+    body: "What to fix first, and whether handing marketing to RevEx makes sense for you.",
   },
 ];
 
@@ -41,14 +41,14 @@ export default function BookACallPage() {
             <div>
               <p className="eyebrow text-electric-300">
                 <span aria-hidden="true" className="h-px w-6 bg-electric-300/60" />
-                Book a discovery call
+                Free consultation
               </p>
               <h1 className="mt-6 text-4xl leading-[1.05] font-semibold tracking-[-0.03em] text-balance sm:text-5xl lg:text-6xl">
                 Let&apos;s Talk About Growing Your Business.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-steel">
-                Tell us what you&apos;re building, who you&apos;re trying to reach and where you need
-                business development support. Let&apos;s explore how RevEx can help.
+                A free, no-obligation 20-minute call. We&apos;ll look at how customers find you today,
+                where revenue is slipping away, and the quick wins worth doing first.
               </p>
             </div>
             <dl className="grid grid-cols-2 gap-4">

@@ -23,7 +23,7 @@ export function ContactOptions({ className }: ContactOptionsProps) {
           <CalendarClock aria-hidden="true" className="relative mt-6 size-7 text-electric-300" />
           <h3 className="relative mt-4 text-2xl font-semibold tracking-[-0.02em]">Ready to talk?</h3>
           <p className="relative mt-3 leading-relaxed text-steel">
-            Pick a time for a 20-minute discovery call directly in our live calendar — no form required.
+            Pick a time for a free 20-minute consultation directly in our live calendar. No form required.
           </p>
           <CtaLink href={bookingCta.href} className="relative mt-7 w-full">
             {bookingCta.label}
@@ -73,12 +73,12 @@ export function ContactOptions({ className }: ContactOptionsProps) {
         </div>
       </div>
 
-      <div className="rounded-[1.75rem] border border-border bg-white p-6 shadow-[0_40px_100px_-50px_rgb(11_16_32/0.45)] sm:p-10">
+      <div className="rounded-[1.75rem] border border-border bg-white p-5 shadow-[0_40px_100px_-50px_rgb(11_16_32/0.45)] sm:p-10">
         <span className="eyebrow text-electric-600">Option 02</span>
-        <h3 className="mt-4 text-2xl font-semibold tracking-[-0.02em] text-navy">Send a business enquiry</h3>
+        <h3 className="mt-4 text-2xl font-semibold tracking-[-0.02em] text-navy">Get a free growth plan</h3>
         <p className="mt-2 mb-8 text-slate-ink">
-          Prefer to share details first? Complete the form and RevEx will reply by email from{" "}
-          {siteConfig.businessEmail}.
+          Answer six quick questions, mostly taps. We&apos;ll reply within one business day with first
+          thoughts on where your next customers will come from.
         </p>
         <ContactForm />
       </div>

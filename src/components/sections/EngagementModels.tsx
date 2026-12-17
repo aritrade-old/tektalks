@@ -12,9 +12,9 @@ export function EngagementModels() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           id="models-heading"
-          eyebrow="Engagement models"
-          title="Business Development That Fits Your Business."
-          description="Choose the structure that matches your stage, sales cycle and budget. Every engagement is scoped individually."
+          eyebrow="Outbound sales engagements"
+          title="Want us to run outbound sales too?"
+          description="For B2B companies that need booked meetings: prove it with a fixed-fee pilot, then scale with the model that fits your sales cycle."
           align="center"
           className="mb-14"
         />
@@ -43,7 +43,7 @@ export function EngagementModels() {
                 </span>
                 {model.featured ? (
                   <span className="rounded-full border border-electric/40 bg-electric/15 px-3 py-1 text-[0.7rem] font-medium text-electric-300">
-                    Dedicated support
+                    Recommended
                   </span>
                 ) : null}
               </div>

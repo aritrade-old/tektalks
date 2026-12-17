@@ -41,8 +41,8 @@ export function PipelineVisual() {
 
         <div className="relative mb-6 flex items-center justify-between">
           <p className="eyebrow text-steel">
-            <span className="sm:hidden">BD pipeline</span>
-            <span className="hidden sm:inline">Business development pipeline</span>
+            <span className="sm:hidden">Growth engine</span>
+            <span className="hidden sm:inline">Your growth engine</span>
           </p>
           <span className="flex items-center gap-2 whitespace-nowrap font-mono text-[0.68rem] tracking-wider text-electric-300">
             <span className="relative flex size-2">
@@ -53,7 +53,7 @@ export function PipelineVisual() {
           </span>
         </div>
 
-        <ol className="relative flex flex-col items-center" aria-label="Pipeline stages">
+        <ol className="relative flex flex-col items-center" aria-label="Growth engine stages">
           {pipelineStages.map((item, index) => {
             const isActive = index === active;
             const isPast = index < active;

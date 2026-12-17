@@ -8,13 +8,13 @@ import { siteConfig } from "./site";
 export const founder = {
   name: "Aritra De",
   initials: "AD",
-  designation: "Founder & Independent Business Development Consultant",
+  designation: "Founder, RevEx Consultancy",
   organisation: "RevEx Consultancy",
   photo: "/images/founder/aritra-de.jpg" as string,
   photoAlt: "Portrait of Aritra De, Founder of RevEx Consultancy",
   linkedinUrl: siteConfig.linkedinUrl,
   bio: [
-    "Aritra founded RevEx Consultancy to give startups, technology companies and specialised agencies access to focused, relationship-driven business development without needing to build a full internal sales team first.",
-    "He works directly with each partner — learning their product, defining who they should be talking to, and leading the outbound conversations, qualification and follow-ups that turn interest into discovery calls.",
+    "Aritra founded RevEx Consultancy so business owners could hand off marketing and growth to one accountable partner instead of juggling freelancers and agencies.",
+    "He works directly with every client: running the free consultation, building the growth plan, and managing the specialists and development partners who deliver it, from websites and SEO to content, automation and outbound sales.",
   ],
 };

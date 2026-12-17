@@ -10,8 +10,8 @@ export function WhyRevex() {
         <SectionHeading
           id="why-heading"
           eyebrow="Why RevEx"
-          title="An Extension of Your Business Development Team."
-          description="RevEx works alongside your team as a focused, flexible business development partner — not a high-volume call centre."
+          title="An Extension of Your Team, Not Another Vendor."
+          description="RevEx works alongside you as your marketing and growth team, with vetted specialists behind one point of contact."
           align="center"
           className="mb-14"
         />

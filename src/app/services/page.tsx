@@ -1,5 +1,6 @@
 import { EngagementModels } from "@/components/sections/EngagementModels";
 import { FinalCTA } from "@/components/sections/FinalCTA";
+import { OperatingModels } from "@/components/sections/OperatingModels";
 import { Services } from "@/components/sections/Services";
 import { WhyRevex } from "@/components/sections/WhyRevex";
 import { CtaLink } from "@/components/shared/CtaLink";
@@ -11,9 +12,9 @@ import { siteConfig } from "@/config/site";
 import { absoluteUrl, createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "B2B Lead Generation, Cold Calling & Appointment Setting Services",
+  title: "Services — Websites, SEO, AI Automation, Content, Video & Outbound",
   description:
-    "Outsourced business development services for startups and SaaS companies: B2B lead generation, cold calling and outbound outreach, lead qualification, discovery-call generation, follow-ups and go-to-market partnerships.",
+    "Done-for-you marketing and growth services: website design and development, SEO, AI agents and n8n automation, content and social media, video editing, and outbound sales, managed end to end by RevEx.",
   path: "/services",
 });
 
@@ -31,7 +32,7 @@ const servicesJsonLd = {
       description: service.summary,
       url: absoluteUrl(`/services#${service.id}`),
       provider: { "@id": `${siteConfig.url}/#organization` },
-      areaServed: ["India", "Worldwide"],
+      areaServed: ["United States", "United Kingdom", "Europe", "India"],
     },
   })),
 };
@@ -43,19 +44,20 @@ export default function ServicesPage() {
         eyebrow="Services"
         title={
           <>
-            Business development that moves opportunities{" "}
-            <span className="text-gradient-electric">forward.</span>
+            Your whole growth engine,{" "}
+            <span className="text-gradient-electric">handled.</span>
           </>
         }
-        description="RevEx covers the early and middle stages of your sales cycle — identifying the right prospects, starting conversations, qualifying interest and arranging discovery calls — so your team can focus on closing and delivering."
+        description="Websites, SEO, AI automation, content, social media, video and outbound sales, run end to end by one team. Start with a free consultation, then hand over as much or as little as you like."
       >
         <CtaLink href={bookingCta.href} size="lg">
           {bookingCta.label}
         </CtaLink>
         <CtaLink href="#engagement" size="lg" variant="outlineDark" icon="none">
-          See engagement models
+          See outbound pricing
         </CtaLink>
       </PageHero>
+      <OperatingModels />
       <Services detailed showHeading={false} className="pt-16 sm:pt-20" />
       <WhyRevex />
       <div id="engagement" className="scroll-mt-20">

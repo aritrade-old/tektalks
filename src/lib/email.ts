@@ -53,11 +53,11 @@ export async function sendEnquiryNotification(enquiry: ContactFormValues, meta: 
     ["Business email", enquiry.email],
     ["Company", enquiry.company],
     ["Website", enquiry.website || "Not provided"],
-    ["Designation", enquiry.designation],
-    ["Industry", enquiry.industry],
-    ["Target geography", enquiry.geography],
-    ["Services required", enquiry.services.join(", ")],
-    ["Preferred engagement", enquiry.engagement],
+    ["Designation", enquiry.designation || "Not provided"],
+    ["Industry", enquiry.industry || "Not provided"],
+    ["Target geography", enquiry.geography || "Not provided"],
+    ["Services required", enquiry.services.join(", ") || "Not provided"],
+    ["Preferred engagement", enquiry.engagement || "Not provided"],
     ["Submitted", meta.submittedAt],
   ];
   if (meta.attribution) rows.push(["Attribution", meta.attribution]);
@@ -67,7 +67,7 @@ export async function sendEnquiryNotification(enquiry: ContactFormValues, meta: 
     "",
     ...rows.map(([label, value]) => `${label}: ${value}`),
     "",
-    "Business development requirements:",
+    "What they sell and who they want to reach:",
     enquiry.requirements,
   ].join("\n");
 
@@ -88,7 +88,7 @@ export async function sendEnquiryNotification(enquiry: ContactFormValues, meta: 
         .join("")}
     </table>
     <div style="border:1px solid #E4E8F0;border-top:0;padding:16px;border-radius:0 0 12px 12px">
-      <div style="font-size:13px;color:#4B5468;margin-bottom:8px">Business development requirements</div>
+      <div style="font-size:13px;color:#4B5468;margin-bottom:8px">What they sell and who they want to reach</div>
       <div style="font-size:14px;line-height:1.6;white-space:pre-wrap">${escapeHtml(enquiry.requirements)}</div>
     </div>
     <p style="font-size:12px;color:#9CA3AF;margin-top:16px">Reply directly to this email to respond to ${escapeHtml(enquiry.fullName)}.</p>

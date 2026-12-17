@@ -45,7 +45,7 @@ export const partners: Partner[] = [
     slug: "dev-creates",
     index: "Partner 02",
     name: "Dev Creates",
-    url: "https://dev-createss.vercel.app/",
+    url: "https://devcreatess.in/",
     category: ["Website Development", "SaaS", "Digital Solutions"],
     headline: "Connecting Growing Businesses with Digital Solutions That Accelerate Growth.",
     description:

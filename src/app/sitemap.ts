@@ -8,6 +8,7 @@ const routes: { path: string; priority: number; changeFrequency: "weekly" | "mon
   { path: "/", priority: 1, changeFrequency: "weekly" },
   { path: "/services", priority: 0.9, changeFrequency: "monthly" },
   { path: "/book-a-call", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/portfolio", priority: 0.8, changeFrequency: "monthly" },
   { path: "/partnerships", priority: 0.8, changeFrequency: "monthly" },
   { path: "/approach", priority: 0.7, changeFrequency: "monthly" },
   { path: "/industries", priority: 0.7, changeFrequency: "monthly" },

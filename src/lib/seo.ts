@@ -29,7 +29,7 @@ export function createPageMetadata({ title, description, path, keywords }: PageM
     alternates: { canonical: path },
     openGraph: {
       type: "website",
-      locale: "en_IN",
+      locale: "en_US",
       url: path,
       siteName: siteConfig.name,
       title: fullTitle,

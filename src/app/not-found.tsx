@@ -7,7 +7,7 @@ export default function NotFound() {
     <PageHero
       eyebrow="404"
       title="This page could not be found."
-      description="The link may be outdated or the page may have moved. Head back to the homepage or book a discovery call."
+      description="The link may be outdated or the page may have moved. Head back to the homepage or book a free consultation."
       className="min-h-[70vh]"
     >
       <CtaLink href="/" size="lg">

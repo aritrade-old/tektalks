@@ -8,6 +8,7 @@ export const mainNav: NavItem[] = [
   { label: "Services", href: "/services" },
   { label: "Industries", href: "/industries" },
   { label: "Our Approach", href: "/approach" },
+  { label: "Portfolio", href: "/portfolio" },
   { label: "Partnerships", href: "/partnerships" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
@@ -16,11 +17,12 @@ export const mainNav: NavItem[] = [
 export const footerNav: NavItem[] = mainNav;
 
 export const footerServices: NavItem[] = [
-  { label: "B2B Lead Generation", href: "/services#b2b-lead-generation" },
-  { label: "Outbound Sales", href: "/services#cold-calling-outbound" },
-  { label: "Lead Qualification", href: "/services#lead-qualification" },
-  { label: "Discovery Call Generation", href: "/services#discovery-call-generation" },
-  { label: "GTM Partnerships", href: "/services#gtm-partnerships" },
+  { label: "Website Design & Development", href: "/services#website-development" },
+  { label: "SEO & Advanced SEO", href: "/services#seo" },
+  { label: "AI Agents & Automation", href: "/services#ai-automation" },
+  { label: "Content & Social Media", href: "/services#content-social" },
+  { label: "Video Editing", href: "/services#video-editing" },
+  { label: "Outbound Sales", href: "/services#outbound-sales" },
 ];
 
 export const legalNav: NavItem[] = [
@@ -29,6 +31,6 @@ export const legalNav: NavItem[] = [
 ];
 
 export const bookingCta = {
-  label: "Book a Discovery Call",
+  label: "Book a Free Consultation",
   href: "/book-a-call",
 } as const;

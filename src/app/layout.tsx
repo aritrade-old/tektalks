@@ -28,7 +28,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} | B2B Lead Generation & Business Development Consultancy India`,
+    default: `${siteConfig.name} | Outsourced Marketing & Growth Team`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   formatDetection: { telephone: false, email: false, address: false },
   openGraph: {
     type: "website",
-    locale: "en_IN",
+    locale: "en_US",
     siteName: siteConfig.name,
     url: "/",
     title: siteConfig.name,
@@ -78,8 +78,10 @@ const organizationJsonLd = {
   logo: `${siteConfig.url}/icon.svg`,
   image: `${siteConfig.url}/opengraph-image`,
   areaServed: [
+    { "@type": "Country", name: "United States" },
+    { "@type": "Country", name: "United Kingdom" },
+    { "@type": "Place", name: "Europe" },
     { "@type": "Country", name: "India" },
-    { "@type": "Place", name: "Worldwide" },
   ],
   founder: {
     "@type": "Person",
@@ -90,7 +92,7 @@ const organizationJsonLd = {
   knowsAbout: services.map((service) => service.title),
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "Business development services",
+    name: "Marketing and growth services",
     itemListElement: services.map((service) => ({
       "@type": "Offer",
       itemOffered: { "@type": "Service", name: service.title, description: service.summary },
@@ -107,12 +109,12 @@ const websiteJsonLd = {
   name: siteConfig.name,
   url: siteConfig.url,
   publisher: { "@id": `${siteConfig.url}/#organization` },
-  inLanguage: "en-IN",
+  inLanguage: "en",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-IN" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <head>
         <link rel="preconnect" href="https://app.cal.com" />
         <link rel="dns-prefetch" href="https://cal.com" />

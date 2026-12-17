@@ -91,7 +91,7 @@ export async function POST(request: NextRequest) {
     if (error instanceof EmailNotConfiguredError) {
       console.error("[contact] Email delivery is not configured: set RESEND_API_KEY and CONTACT_EMAIL.");
       return json(
-        { ok: false, error: "Our enquiry inbox is temporarily unavailable. Please book a discovery call instead." },
+        { ok: false, error: "Our enquiry inbox is temporarily unavailable. Please book a free consultation instead." },
         503,
       );
     }

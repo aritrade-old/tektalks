@@ -11,12 +11,12 @@ export function Challenge() {
             <SectionHeading
               id="challenge-heading"
               eyebrow="The business challenge"
-              title="Great Products Deserve Better Sales Opportunities."
-              description="Many growing businesses have the product, the expertise and the ambition — but not the business development engine needed to reach buyers consistently."
+              title="Great Businesses Shouldn't Need to Be Marketing Experts."
+              description="You're brilliant at what you do. But growing today takes a website, search, content, social, video and automation all working together, and that's a team most businesses don't have."
             />
             <blockquote className="mt-10 border-l-2 border-electric pl-6 text-xl leading-snug font-medium tracking-[-0.01em] text-navy">
-              RevEx bridges the gap between having something valuable to sell and reaching the people who
-              are ready to buy.
+              RevEx becomes that team: one partner, one plan, everything handled, so you can get back to
+              running your business.
             </blockquote>
           </div>
 

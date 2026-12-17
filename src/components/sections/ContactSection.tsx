@@ -9,7 +9,7 @@ export function ContactSection() {
           id="contact-heading"
           eyebrow="Contact Us"
           title="Let's Explore How We Can Grow Together."
-          description="Book a 20-minute discovery call, email us, or tell us about your business, target customers and growth objectives below."
+          description="Book a free 20-minute consultation, email us, or answer a few quick questions below and we'll send a growth plan."
           className="mb-14"
         />
         <ContactOptions />

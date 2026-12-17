@@ -12,70 +12,69 @@ export const processSteps: ProcessStep[] = [
     number: "01",
     title: "Understand",
     summary:
-      "Understand the client's product, service, value proposition, ideal customer profile and commercial objectives.",
+      "A free consultation to understand your business, your customers and where revenue is slipping away.",
     details: [
-      "Product and value proposition deep-dive",
-      "Ideal customer profile and buyer personas",
-      "Commercial objectives and success criteria",
+      "Your offer, customers and goals",
+      "Review of website, marketing and sales",
+      "Quick wins you can act on straight away",
     ],
   },
   {
     number: "02",
-    title: "Identify",
-    summary:
-      "Research target organisations, identify decision-makers and develop qualified prospect lists.",
+    title: "Plan",
+    summary: "A clear growth plan: what we'll take on, in what order, by when and at what price.",
     details: [
-      "Market and account research",
-      "Decision-maker mapping",
-      "Prioritised prospect lists",
+      "Prioritised roadmap by revenue impact",
+      "Scope, timeline and price agreed up front",
+      "Goals and how we'll measure them",
     ],
   },
   {
     number: "03",
-    title: "Connect",
-    summary: "Initiate conversations through targeted outbound engagement and cold calling.",
+    title: "Build",
+    summary:
+      "We build the foundations: website, SEO fixes, automations and the brand assets your marketing needs.",
     details: [
-      "Messaging tailored to each segment",
-      "Cold calling and outbound email",
-      "Professional representation of your brand",
+      "Website design and development",
+      "Technical SEO and tracking set-up",
+      "AI agents and workflow automation",
     ],
   },
   {
     number: "04",
-    title: "Qualify",
-    summary:
-      "Understand business requirements, identify genuine interest and assess potential opportunities.",
+    title: "Launch",
+    summary: "Everything goes live, connected and tested, with you signing off each piece before launch.",
     details: [
-      "Requirement and pain-point discovery",
-      "Authority, budget and timing signals",
-      "Opportunity notes shared with your team",
+      "Testing across devices and tools",
+      "Your approval before anything goes live",
+      "Handover of logins and documentation",
     ],
   },
   {
     number: "05",
-    title: "Engage",
-    summary: "Arrange discovery calls, coordinate stakeholders and maintain relationships.",
+    title: "Grow",
+    summary:
+      "We keep the engine running: content, social media, video, SEO and outbound working every week.",
     details: [
-      "Discovery-call scheduling",
-      "Stakeholder coordination",
-      "Context handover before each meeting",
+      "Content, social media and video editing",
+      "Ongoing SEO and new pages",
+      "Outbound sales and lead follow-up",
     ],
   },
   {
     number: "06",
-    title: "Convert",
-    summary:
-      "Support follow-ups, opportunity development and progression towards commercial closure.",
+    title: "Improve",
+    summary: "Regular reports on what's working, then we double down on it and fix what isn't.",
     details: [
-      "Structured follow-up cadence",
-      "Opportunity progression support",
-      "Collaborative path towards closure",
+      "Plain-language monthly reports",
+      "Testing new ideas and channels",
+      "Shifting effort to what drives revenue",
     ],
   },
 ];
 
 export const closureNote =
-  "Final deal closure is collaborative. Outcomes depend on the client's offering, pricing, sales process and delivery capabilities — RevEx supports the journey, and the client owns the commercial agreement and delivery.";
+  "Results depend on your offer, pricing and market, so we agree clear goals up front and report progress regularly. You stay in control: nothing goes live without your approval.";
 
 export type Industry = {
   title: string;
@@ -85,57 +84,49 @@ export type Industry = {
 
 export const industries: Industry[] = [
   {
-    title: "Cybersecurity & Information Security",
-    description:
-      "Introducing security products and services to the IT, risk and security leaders responsible for evaluating them.",
-    icon: "shield",
-  },
-  {
-    title: "SaaS & Enterprise Software",
-    description:
-      "Building outbound pipeline for software products that need conversations with operational and technical buyers.",
-    icon: "layers",
-  },
-  {
-    title: "Website Development & Digital Agencies",
-    description:
-      "Connecting agencies with businesses that need new websites, revamps, e-commerce or digital growth support.",
-    icon: "browser",
-  },
-  {
-    title: "Technology Consulting",
-    description:
-      "Opening doors for advisory and consulting firms that sell expertise to growing and established organisations.",
-    icon: "lightbulb",
-  },
-  {
-    title: "IT Services & Managed Services",
-    description:
-      "Generating qualified conversations for providers of infrastructure, support and managed technology services.",
-    icon: "server",
-  },
-  {
-    title: "B2B Startups",
-    description:
-      "Giving early-stage teams a structured business development function before they build an in-house sales team.",
+    title: "Startups & SaaS",
+    description: "Launch sites, product-led funnels and content that turn early traffic into trials and demos.",
     icon: "rocket",
   },
   {
+    title: "Local Service Businesses",
+    description: "Clinics, salons, trades and studios that need to be found on Google and booked online.",
+    icon: "mapPin",
+  },
+  {
+    title: "E-commerce & D2C Brands",
+    description: "Online stores, product SEO, short-form video and social content that drive repeat sales.",
+    icon: "store",
+  },
+  {
     title: "Professional Services",
-    description:
-      "Supporting specialised B2B service providers in reaching new clients with a clear, credible message.",
+    description: "Law, accounting and consulting firms that win clients on trust, expertise and referrals.",
     icon: "briefcase",
   },
   {
-    title: "Emerging Technology Companies",
-    description:
-      "Helping new technology categories find early adopters and explain their value to the right stakeholders.",
-    icon: "sparkles",
+    title: "Agencies & Consultancies",
+    description: "Agencies that need their own marketing, outbound and automation handled while they serve clients.",
+    icon: "lightbulb",
+  },
+  {
+    title: "Cybersecurity & IT Services",
+    description: "Technical offers explained clearly to the buyers who evaluate them, backed by outbound sales.",
+    icon: "shield",
+  },
+  {
+    title: "Education & Coaching",
+    description: "Courses, coaches and training providers that grow through content, video and automated follow-up.",
+    icon: "graduation",
+  },
+  {
+    title: "Real Estate & Hospitality",
+    description: "Listings, venues and stays that need great visuals, local search and fast replies to enquiries.",
+    icon: "building",
   },
 ];
 
 export const industriesNote =
-  "These are the technology-led sectors RevEx is focused on and actively collaborates within. Every engagement begins by learning your market in depth rather than assuming prior experience in it.";
+  "From local businesses to fast-growing startups, RevEx helps businesses that are great at what they do get the marketing and customers they deserve. Every engagement starts by learning your market first.";
 
 export type Differentiator = {
   title: string;
@@ -145,24 +136,24 @@ export type Differentiator = {
 
 export const differentiators: Differentiator[] = [
   {
-    title: "Flexible Engagement Models",
-    body: "Work through monthly retainers, commission-based partnerships, project engagements or hybrid arrangements.",
-    icon: "sliders",
+    title: "One Partner, Everything Handled",
+    body: "No juggling freelancers. One point of contact, one plan and one team accountable for results.",
+    icon: "network",
   },
   {
-    title: "Relationship-Driven Selling",
-    body: "Focus on meaningful conversations and developing prospect relationships rather than simply chasing call volumes.",
-    icon: "handshake",
-  },
-  {
-    title: "End-to-End Prospect Engagement",
-    body: "Support the sales development journey from prospect identification to qualification, meeting generation and follow-up.",
+    title: "Revenue First",
+    body: "Every website, post and automation is judged by the enquiries and sales it brings in, not by likes.",
     icon: "route",
   },
   {
-    title: "Independent & Partner-Led",
-    body: "Collaborate with specialised startups, agencies and delivery partners to help businesses access business development capabilities without immediately building a complete internal sales team.",
-    icon: "network",
+    title: "Start Free, Scale When Ready",
+    body: "Begin with a free consultation, then hand over one service or your whole growth engine.",
+    icon: "sliders",
+  },
+  {
+    title: "Clear, Honest Reporting",
+    body: "Regular reports in plain language: what we did, what it brought in and what we'll do next.",
+    icon: "handshake",
   },
 ];
 
@@ -178,64 +169,63 @@ export type EngagementModel = {
 
 export const engagementModels: EngagementModel[] = [
   {
-    label: "Model 01",
-    title: "Commission-Based Partnership",
+    label: "Start here",
+    title: "30-Day Outbound Pilot",
     idealFor:
-      "Ideal for startups and agencies looking to acquire customers without a large fixed monthly commitment.",
+      "A fixed-fee, fixed-scope test of one market and one offer, so you see real conversations and reply data before committing long term.",
     includes: [
-      "Prospect identification",
-      "Outbound outreach",
-      "Lead qualification",
-      "Discovery-call generation",
-      "Agreed commission-based compensation",
+      "ICP and buyer-persona workshop",
+      "Researched list of target accounts and decision-makers",
+      "Messaging and call scripts approved by you",
+      "Cold calling and email outreach in your buyers' time zone",
+      "Qualified discovery calls booked on your calendar",
+      "Weekly report and an end-of-pilot review",
     ],
-    cta: "Discuss Commission Partnership",
-    engagement: "commission",
-  },
-  {
-    label: "Model 02",
-    title: "Monthly Retainer",
-    idealFor:
-      "Ideal for businesses looking for consistent outbound sales and dedicated business development support.",
-    includes: [
-      "Defined monthly engagement scope",
-      "Prospect research",
-      "Outbound sales execution",
-      "Lead qualification",
-      "Pipeline management",
-      "Follow-up coordination",
-      "Periodic reporting",
-    ],
-    cta: "Discuss Retainer Engagement",
-    engagement: "retainer",
+    cta: "Discuss a Pilot",
+    engagement: "pilot",
     featured: true,
   },
   {
-    label: "Model 03",
-    title: "Hybrid Engagement",
+    label: "Scale",
+    title: "Monthly Retainer",
     idealFor:
-      "Ideal for businesses combining predictable engagement costs with performance-linked incentives.",
+      "Your dedicated outbound function after the pilot: consistent pipeline without hiring and managing an in-house SDR team.",
     includes: [
-      "Fixed engagement fee",
-      "Defined sales activities",
-      "Qualified opportunity generation",
-      "Agreed performance-based compensation",
+      "Everything in the pilot, run continuously",
+      "Ongoing list building and messaging tests",
+      "Pipeline management and follow-ups",
+      "CRM updates and shared reporting",
+      "Monthly strategy review",
     ],
-    cta: "Explore Hybrid Partnership",
+    cta: "Discuss a Retainer",
+    engagement: "retainer",
+  },
+  {
+    label: "Align incentives",
+    title: "Performance Hybrid",
+    idealFor:
+      "A lower fixed fee plus a performance component tied to qualified meetings or closed revenue, for established offers with a proven sales process.",
+    includes: [
+      "Reduced fixed monthly fee",
+      "Agreed definition of a qualified meeting",
+      "Performance-based fee per meeting or per deal",
+      "Same execution and reporting as the retainer",
+    ],
+    cta: "Discuss a Hybrid",
     engagement: "hybrid",
   },
 ];
 
 export const engagementDisclaimer =
-  "Engagement terms are agreed individually. RevEx does not guarantee sales or customer acquisition; outcomes depend on market conditions and on each partner's offering, pricing and sales process.";
+  "Fees are quoted in USD, GBP or EUR and invoiced via Wise or Stripe. Every engagement runs under a written agreement and NDA, with outreach that follows GDPR and CAN-SPAM.";
 
 export const aboutCopy = {
-  headline: "Building the Bridge Between Businesses and Their Next Customers.",
+  headline: "Your Marketing and Growth Team, Without the Hiring.",
   paragraphs: [
-    "RevEx Consultancy was established with a simple belief: great businesses need the right conversations to grow.",
-    "We work independently with startups, technology companies and specialised agencies to support customer acquisition through structured prospecting, outbound sales and relationship-driven business development.",
-    "Rather than operating as a traditional outsourcing vendor, RevEx works as an extension of its partners' commercial teams.",
-    "Our approach combines research, communication, persistence and strategic thinking to help businesses build meaningful sales opportunities.",
+    "RevEx Consultancy was founded on a simple belief: business owners should spend their time on what they do best, not on fighting with websites, algorithms and marketing tools.",
+    "We become your outsourced marketing and growth team. It starts with a free consultation to find where your revenue is leaking, then we take over as much as you want: website, SEO, AI automation, content, social media, video editing and outbound sales.",
+    "Behind one point of contact sits our own team and a network of vetted development and creative partners, so every piece is handled by a specialist and managed end to end.",
+    "Everything we do is measured against one goal: more customers and more revenue for your business.",
   ],
 };
 
@@ -248,32 +238,32 @@ export const faqs: FaqItem[] = [
   {
     question: "What does RevEx Consultancy do?",
     answer:
-      "RevEx is an independent business development and revenue growth consultancy. We help startups, technology companies, SaaS businesses and agencies acquire customers by researching prospects, generating qualified B2B leads, starting conversations through cold calling and outbound outreach, qualifying opportunities, arranging discovery calls and supporting follow-ups.",
+      "RevEx is an outsourced marketing and growth partner. We start with a free consultation to find where your business can earn more, then take marketing off your plate: website design and development, SEO, AI automation, content creation, social media management, video editing and outbound sales, all managed end to end.",
   },
   {
     question: "Does RevEx work with startups and established businesses?",
     answer:
-      "Yes. RevEx works with early-stage startups that need a business development function before building an in-house sales team, as well as established businesses looking to add outbound capacity or enter new markets.",
+      "Yes. We work with founders and small teams who don't have a marketing department yet, as well as established businesses that want one partner to run their growth instead of managing several freelancers.",
   },
   {
-    question: "Do you provide only cold calling or complete business development support?",
+    question: "Do you provide only cold calling, or complete marketing and sales support?",
     answer:
-      "Cold calling is one part of what we do. RevEx supports the wider sales development journey: target market research, lead generation, outbound outreach, qualification, discovery-call generation, relationship management and follow-ups.",
+      "Cold calling is one part of what we do. RevEx can run your whole growth engine: outbound sales and lead generation, plus the website, SEO, content, social media, video and automation that make prospects trust you and buy.",
   },
   {
-    question: "Do you offer commission-based engagements?",
+    question: "How do engagements start, and how is pricing structured?",
     answer:
-      "Yes. Alongside monthly retainers, project engagements and hybrid models, RevEx offers commission-based partnerships for suitable businesses. Terms are agreed individually based on the offering, sales cycle and scope.",
+      "Most clients start with a fixed-fee 30-day pilot focused on one market and one offer. After the pilot you can move to a monthly retainer or a hybrid model with a performance component. Fees are quoted in USD, GBP or EUR.",
   },
   {
     question: "Can RevEx help generate B2B enterprise leads?",
     answer:
-      "Yes. RevEx researches target organisations, identifies relevant decision-makers and initiates conversations with enterprise and mid-market prospects. Results depend on the offering, market and sales cycle, so we do not guarantee specific lead volumes or sales.",
+      "Yes. RevEx researches target organisations, identifies relevant decision-makers and initiates conversations with enterprise and mid-market prospects. We agree target accounts, qualification criteria and reporting up front so you can judge progress every week.",
   },
   {
-    question: "Do you work with international businesses?",
+    question: "Do you cover US, UK and European time zones?",
     answer:
-      "Yes. RevEx is based in India and works with businesses in India and international markets, including companies looking to reach Indian buyers and Indian companies expanding abroad.",
+      "Yes. Calls and outreach are run during your buyers' business hours, and we're available for check-ins in your time zone. RevEx is based in India, which keeps costs well below an in-house SDR in the US or UK, and works with clients in the US, UK, Europe, the Middle East and India.",
   },
   {
     question: "How do you qualify prospective customers?",
@@ -281,18 +271,23 @@ export const faqs: FaqItem[] = [
       "We agree qualification criteria with you up front — typically requirement fit, business challenge, decision-making authority, timing and buying intent. Prospects are assessed against those criteria through conversation before any discovery call is arranged.",
   },
   {
-    question: "Does RevEx provide technical or website development services?",
+    question: "Is the first consultation really free?",
     answer:
-      "No. RevEx handles business development and customer acquisition support. Specialised products and delivery services — such as cybersecurity technology, SaaS platforms or website development — are owned and delivered by the respective partner companies.",
+      "Yes. The first 20-minute consultation is free and comes with no obligation. We look at your website, marketing and sales process, point out where you're losing leads or revenue, and suggest quick wins you can act on whether or not you work with us.",
   },
   {
-    question: "How does the discovery-call process work?",
+    question: "Does RevEx provide technical or website development services?",
     answer:
-      "Book a 20-minute discovery call directly on this website through our Cal.com scheduler. On the call, we discuss what you sell, who you want to reach and where you need support, then explore whether there is a good fit and which engagement model makes sense.",
+      "Yes. RevEx is your single point of contact for websites, SEO, AI automation, content, social media and video editing. We manage every project end to end and deliver it with our own team and vetted development partners, so you get one plan, one price and one person accountable for results.",
+  },
+  {
+    question: "What happens on the free consultation?",
+    answer:
+      "Book a free 20-minute consultation directly on this website. We look at how customers find you today, where leads or revenue are slipping away, and the quick wins worth doing first. If there's a fit, we follow up with a growth plan.",
   },
   {
     question: "How do I start working with RevEx?",
     answer:
-      "Either book a 20-minute discovery call or send a business enquiry through the contact form. If there is a fit, we agree the scope, engagement model and qualification criteria, then begin with the Understand phase of our approach.",
+      "Book a free consultation or send an enquiry through the contact form. If there's a fit, we send a growth plan with scope, timeline and price, and start with whatever will bring in revenue fastest.",
   },
 ];
