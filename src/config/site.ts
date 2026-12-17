@@ -57,4 +57,20 @@ export const siteConfig = {
   ],
 } as const;
 
+/**
+ * RevEx's own social profiles. Add the link when a profile goes live; the footer and the
+ * structured data (sameAs) only show the ones with a link. Managed in RevEx Social.
+ */
+export const socialProfiles: { label: string; url?: string }[] = [
+  { label: "X", url: "https://x.com/consultrevex" },
+  { label: "LinkedIn", url: clean(process.env.NEXT_PUBLIC_LINKEDIN_URL) },
+  { label: "Instagram", url: "https://www.instagram.com/revexconsultancy/" },
+  { label: "Threads", url: "https://www.threads.com/@revexconsultancy" },
+  { label: "Facebook", url: "https://www.facebook.com/profile.php?id=61597678051619" },
+  { label: "Reddit" },
+];
+export const liveSocialProfiles = socialProfiles.filter(
+  (p): p is { label: string; url: string } => Boolean(p.url),
+);
+
 export type SiteConfig = typeof siteConfig;

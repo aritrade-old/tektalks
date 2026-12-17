@@ -1,11 +1,10 @@
 import Link from "next/link";
-import { Globe, Mail, MapPin } from "lucide-react";
+import { Globe, Mail, MapPin, Share2 } from "lucide-react";
 
 import { Logo } from "@/components/layout/Logo";
 import { CtaLink } from "@/components/shared/CtaLink";
-import { LinkedInIcon } from "@/components/shared/Icon";
 import { bookingCta, footerNav, footerServices, legalNav } from "@/config/navigation";
-import { siteConfig } from "@/config/site";
+import { siteConfig, liveSocialProfiles } from "@/config/site";
 
 function FooterColumn({ title, links }: { title: string; links: { label: string; href: string }[] }) {
   return (
@@ -81,18 +80,23 @@ export function Footer() {
                     </Link>
                   )}
                 </li>
-                {siteConfig.linkedinUrl ? (
+                {liveSocialProfiles.length ? (
                   <li className="flex items-start gap-3">
-                    <LinkedInIcon className="mt-0.5 size-4 shrink-0 text-electric-300" />
-                    <a
-                      href={siteConfig.linkedinUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="transition hover:text-white"
-                    >
-                      LinkedIn
-                      <span className="sr-only"> (opens in a new tab)</span>
-                    </a>
+                    <Share2 aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-electric-300" />
+                    <span className="flex flex-wrap gap-x-3 gap-y-1">
+                      {liveSocialProfiles.map((profile) => (
+                        <a
+                          key={profile.label}
+                          href={profile.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="transition hover:text-white"
+                        >
+                          {profile.label}
+                          <span className="sr-only"> (opens in a new tab)</span>
+                        </a>
+                      ))}
+                    </span>
                   </li>
                 ) : null}
               </ul>

@@ -8,7 +8,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { FloatingBookingButton } from "@/components/shared/FloatingBookingButton";
 import { JsonLd } from "@/components/shared/JsonLd";
 import { founder } from "@/config/founder";
-import { siteConfig } from "@/config/site";
+import { siteConfig, liveSocialProfiles } from "@/config/site";
 import { services } from "@/config/services";
 
 import "./globals.css";
@@ -98,7 +98,7 @@ const organizationJsonLd = {
       itemOffered: { "@type": "Service", name: service.title, description: service.summary },
     })),
   },
-  ...(siteConfig.linkedinUrl ? { sameAs: [siteConfig.linkedinUrl] } : {}),
+  ...(liveSocialProfiles.length ? { sameAs: liveSocialProfiles.map((p) => p.url) } : {}),
   ...(siteConfig.businessEmail ? { email: siteConfig.businessEmail } : {}),
 };
 
