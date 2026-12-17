@@ -67,7 +67,7 @@ export const socialProfiles: { label: string; url?: string }[] = [
   { label: "Instagram", url: "https://www.instagram.com/revexconsultancy/" },
   { label: "Threads", url: "https://www.threads.com/@revexconsultancy" },
   { label: "Facebook", url: "https://www.facebook.com/profile.php?id=61597678051619" },
-  { label: "Reddit" },
+  { label: "Reddit", url: "https://www.reddit.com/user/revexconsultancy/" },
 ];
 export const liveSocialProfiles = socialProfiles.filter(
   (p): p is { label: string; url: string } => Boolean(p.url),
