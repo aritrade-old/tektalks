@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { Globe, Mail, MapPin, Share2 } from "lucide-react";
+import { Globe, Mail, MapPin } from "lucide-react";
 
 import { Logo } from "@/components/layout/Logo";
 import { CtaLink } from "@/components/shared/CtaLink";
+import { SocialIcon, socialBrandBackground } from "@/components/shared/SocialIcon";
 import { bookingCta, footerNav, footerServices, legalNav } from "@/config/navigation";
 import { siteConfig, liveSocialProfiles } from "@/config/site";
 
@@ -81,19 +82,21 @@ export function Footer() {
                   )}
                 </li>
                 {liveSocialProfiles.length ? (
-                  <li className="flex items-start gap-3">
-                    <Share2 aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-electric-300" />
-                    <span className="flex flex-wrap gap-x-3 gap-y-1">
+                  <li>
+                    <span className="sr-only">Follow RevEx</span>
+                    <span className="flex flex-wrap gap-2">
                       {liveSocialProfiles.map((profile) => (
                         <a
                           key={profile.label}
                           href={profile.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="transition hover:text-white"
+                          title={`RevEx on ${profile.label}`}
+                          style={{ background: socialBrandBackground[profile.label] }}
+                          className="grid size-10 place-items-center rounded-full text-white ring-1 ring-white/15 transition hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/40 hover:ring-white/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-electric-300 motion-reduce:hover:translate-y-0"
                         >
-                          {profile.label}
-                          <span className="sr-only"> (opens in a new tab)</span>
+                          <SocialIcon label={profile.label} className="size-[18px]" />
+                          <span className="sr-only">RevEx on {profile.label} (opens in a new tab)</span>
                         </a>
                       ))}
                     </span>
