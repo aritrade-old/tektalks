@@ -28,7 +28,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} | Outsourced Marketing & Growth Team`,
+    default: `${siteConfig.name} | Your Revenue Generation Partner: Sales, Marketing & Growth`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,

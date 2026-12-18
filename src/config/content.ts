@@ -220,10 +220,10 @@ export const engagementDisclaimer =
   "Fees are quoted in USD, GBP or EUR and invoiced via Wise or Stripe. Every engagement runs under a written agreement and NDA, with outreach that follows GDPR and CAN-SPAM.";
 
 export const aboutCopy = {
-  headline: "Your Marketing and Growth Team, Without the Hiring.",
+  headline: "Your Revenue Generation Partner, Without the Hiring.",
   paragraphs: [
     "RevEx Consultancy was founded on a simple belief: business owners should spend their time on what they do best, not on fighting with websites, algorithms and marketing tools.",
-    "We become your outsourced marketing and growth team. It starts with a free consultation to find where your revenue is leaking, then we take over as much as you want: website, SEO, AI automation, content, social media, video editing and outbound sales.",
+    "We become your revenue generation partner across sales, marketing and growth. It starts with a free consultation to find where your revenue is leaking, then we take over as much as you want: outbound sales, performance ads, website, SEO, AI automation, content, social media and video editing.",
     "Behind one point of contact sits our own team and a network of vetted development and creative partners, so every piece is handled by a specialist and managed end to end.",
     "Everything we do is measured against one goal: more customers and more revenue for your business.",
   ],
@@ -238,7 +238,7 @@ export const faqs: FaqItem[] = [
   {
     question: "What does RevEx Consultancy do?",
     answer:
-      "RevEx is an outsourced marketing and growth partner. We start with a free consultation to find where your business can earn more, then take marketing off your plate: website design and development, SEO, AI automation, content creation, social media management, video editing and outbound sales, all managed end to end.",
+      "RevEx is your revenue generation partner across sales, marketing and growth. We start with a free consultation to find where your business can earn more, then take sales and marketing off your plate: website design and development, SEO, AI automation, content creation, social media management, video editing and outbound sales, all managed end to end.",
   },
   {
     question: "Does RevEx work with startups and established businesses?",

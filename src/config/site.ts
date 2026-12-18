@@ -27,9 +27,9 @@ export const siteConfig = {
   logoText: "REVEX",
   logoSubtext: "CONSULTANCY",
   tagline: "We Build Conversations. You Build Customers.",
-  positioning: "Your outsourced marketing & growth team.",
+  positioning: "Your revenue generation partner: sales, marketing & growth.",
   description:
-    "RevEx Consultancy is an outsourced marketing and growth partner: a free revenue consultation, then websites, SEO, AI automation, content, social media, video editing and outbound sales, managed end to end for businesses in the US, UK, Europe and India.",
+    "RevEx Consultancy is your revenue generation partner across sales, marketing and growth: a free revenue consultation, then outbound sales, performance ads, websites, SEO, AI automation, content, social media and video editing, managed end to end for businesses in the US, UK, Europe and India.",
   url: resolveSiteUrl(),
   bookingUrl: clean(process.env.NEXT_PUBLIC_CAL_BOOKING_URL) ?? DEFAULT_BOOKING_URL,
   linkedinUrl: clean(process.env.NEXT_PUBLIC_LINKEDIN_URL),
@@ -42,7 +42,8 @@ export const siteConfig = {
   keywords: [
     "outsourced SDR services",
     "B2B appointment setting for SaaS",
-    "outsourced marketing team",
+    "revenue generation partner",
+    "outsourced sales and marketing team",
     "done-for-you marketing agency",
     "website design and SEO services",
     "AI automation agency",

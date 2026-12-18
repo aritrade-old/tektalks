@@ -94,10 +94,10 @@ export function OperatingModels() {
               </span>
             </div>
             <h3 className="relative mt-5 text-2xl font-semibold tracking-[-0.02em] sm:text-3xl">
-              Your outsourced marketing &amp; growth team
+              Your revenue generation partner
             </h3>
             <p className="relative mt-3 leading-relaxed text-steel">
-              Offload branding and marketing to us. We manage everything end to end with our team and vetted
+              Offload sales, marketing and growth to us. We manage everything end to end with our team and vetted
               development partners, so you get every tool you need to grow without hiring an in-house team.
             </p>
             <ul className="relative mt-6 grid gap-2.5 sm:grid-cols-2">

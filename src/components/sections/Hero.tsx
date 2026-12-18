@@ -28,9 +28,9 @@ export function Hero() {
             <span className="text-gradient-electric">You Build Customers.</span>
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-pretty text-steel">
-            Your outsourced growth team. We start with a free consultation to find where your revenue is
-            leaking, then take marketing off your plate: website, SEO, AI automation, content, social
-            media, video and outbound sales, run end to end.
+            One partner for sales, marketing and growth. We start with a free consultation to find where your
+            revenue is leaking, then run the engine that brings it in: outbound sales, ads, website, SEO, AI
+            automation, content, social media and video, end to end.
           </p>
 
           <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">

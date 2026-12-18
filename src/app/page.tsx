@@ -17,9 +17,9 @@ import { faqs } from "@/config/content";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "RevEx Consultancy | Outsourced Marketing & Growth: Websites, SEO, AI Automation & Outbound",
+  title: "RevEx Consultancy | Revenue Generation Partner: Sales, Marketing & Growth",
   description:
-    "Hand your marketing to RevEx. Start with a free revenue consultation, then get websites, SEO, AI automation, content, social media, video editing and outbound sales managed end to end.",
+    "RevEx is your revenue generation partner. Start with a free revenue consultation, then get outbound sales, ads, websites, SEO, AI automation, content, social media and video managed end to end.",
   path: "/",
 });
 

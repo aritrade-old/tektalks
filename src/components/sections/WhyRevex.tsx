@@ -11,7 +11,7 @@ export function WhyRevex() {
           id="why-heading"
           eyebrow="Why RevEx"
           title="An Extension of Your Team, Not Another Vendor."
-          description="RevEx works alongside you as your marketing and growth team, with vetted specialists behind one point of contact."
+          description="RevEx works alongside you as your revenue generation partner across sales, marketing and growth, with vetted specialists behind one point of contact."
           align="center"
           className="mb-14"
         />
