@@ -19,7 +19,7 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "72px",
-          background: "linear-gradient(135deg, #0B1020 0%, #111a3a 60%, #1b2a66 100%)",
+          background: "linear-gradient(135deg, #0e0d0b 0%, #111a3a 60%, #1b2a66 100%)",
           color: "#FFFFFF",
           fontFamily: "sans-serif",
         }}
@@ -30,7 +30,9 @@ export default function OpenGraphImage() {
               width: 56,
               height: 56,
               borderRadius: 14,
-              background: "#3867FF",
+              background: "#0e0d0b",
+              border: "2px solid #c9a35f",
+              color: "#e2c27f",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -50,7 +52,7 @@ export default function OpenGraphImage() {
           <div style={{ fontSize: 70, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2 }}>
             We Build Conversations.
           </div>
-          <div style={{ fontSize: 70, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2, color: "#8AA6FF" }}>
+          <div style={{ fontSize: 70, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2, color: "#e8d3a2" }}>
             You Build Customers.
           </div>
           <div style={{ marginTop: 26, fontSize: 28, color: "#9CA3AF" }}>{siteConfig.positioning}</div>
@@ -66,7 +68,8 @@ export default function OpenGraphImage() {
                 borderRadius: 999,
                 fontSize: 18,
                 border: "1px solid rgba(255,255,255,0.18)",
-                background: index === stages.length - 1 ? "#3867FF" : "rgba(255,255,255,0.05)",
+                background: index === stages.length - 1 ? "#c9a35f" : "rgba(255,255,255,0.05)",
+                color: index === stages.length - 1 ? "#0e0d0b" : "#ffffff",
               }}
             >
               {stage}

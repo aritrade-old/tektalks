@@ -36,7 +36,7 @@ export function PipelineVisual() {
         aria-hidden="true"
         className="glow-electric absolute top-1/2 left-1/2 -z-10 size-[130%] -translate-x-1/2 -translate-y-1/2 opacity-50"
       />
-      <div className="relative overflow-hidden rounded-[1.75rem] border border-white/10 bg-gradient-to-b from-white/[0.07] to-white/[0.02] p-5 shadow-[0_40px_120px_-40px_rgb(56_103_255/0.45)] backdrop-blur-xl sm:p-7">
+      <div className="relative overflow-hidden rounded-[1.75rem] border border-white/10 bg-gradient-to-b from-white/[0.07] to-white/[0.02] p-5 shadow-[0_40px_120px_-40px_rgb(201_163_95/0.45)] backdrop-blur-xl sm:p-7">
         <div aria-hidden="true" className="bg-grid absolute inset-0 opacity-40" />
 
         <div className="relative mb-6 flex items-center justify-between">
@@ -72,7 +72,7 @@ export function PipelineVisual() {
                   className={cn(
                     "group relative flex h-13 w-(--stage-w) sm:w-(--stage-w-sm) items-center justify-between rounded-xl border px-4 text-left transition-colors duration-300 focus-visible:ring-3 focus-visible:ring-electric/60 focus-visible:outline-none sm:h-14 sm:px-5",
                     isActive
-                      ? "border-electric/70 text-white"
+                      ? "border-electric/70 text-navy"
                       : isPast
                         ? "border-electric/25 bg-electric/[0.07] text-white/80 hover:border-electric/40"
                         : "border-white/10 bg-white/[0.03] text-white/60 hover:border-white/25 hover:text-white/90",
@@ -82,7 +82,7 @@ export function PipelineVisual() {
                     <motion.span
                       layoutId="pipeline-active"
                       aria-hidden="true"
-                      className="absolute inset-0 rounded-xl bg-gradient-to-r from-electric to-[#2a4fd6] shadow-[0_10px_40px_-10px_rgb(56_103_255/0.8)]"
+                      className="absolute inset-0 rounded-xl bg-gradient-to-r from-electric-300 via-electric to-[#a07d3f] shadow-[0_10px_40px_-10px_rgb(201_163_95/0.8)]"
                       transition={{ type: "spring", stiffness: 260, damping: 30 }}
                     />
                   ) : null}

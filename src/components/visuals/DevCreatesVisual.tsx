@@ -4,13 +4,13 @@ const bars = [38, 52, 46, 64, 58, 76, 88];
 export function DevCreatesVisual() {
   return (
     <div
-      className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-white/10 bg-[radial-gradient(ellipse_at_top_right,#1b2756_0%,#0b1020_65%)]"
+      className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-white/10 bg-[radial-gradient(ellipse_at_top_right,#1b2756_0%,#0e0d0b_65%)]"
       role="img"
       aria-label="Illustration of a website and SaaS dashboard interface"
     >
       <div aria-hidden="true" className="bg-grid absolute inset-0 opacity-40" />
 
-      <div aria-hidden="true" className="absolute top-[12%] left-[7%] w-[70%] overflow-hidden rounded-xl border border-white/15 bg-[#0f1629] shadow-2xl">
+      <div aria-hidden="true" className="absolute top-[12%] left-[7%] w-[70%] overflow-hidden rounded-xl border border-white/15 bg-[#15130f] shadow-2xl">
         <div className="flex items-center gap-1.5 border-b border-white/10 px-3 py-2">
           <span className="size-2 rounded-full bg-white/20" />
           <span className="size-2 rounded-full bg-white/20" />

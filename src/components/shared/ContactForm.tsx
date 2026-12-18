@@ -148,16 +148,16 @@ function OptionCard({
       onClick={onSelect}
       className={cn(
         "group relative flex w-full items-center gap-3 rounded-2xl border bg-white px-4 py-3.5 text-left transition duration-200",
-        "hover:-translate-y-0.5 hover:border-electric/50 hover:shadow-[0_14px_30px_-20px_rgb(56_103_255/0.7)]",
+        "hover:-translate-y-0.5 hover:border-electric/50 hover:shadow-[0_14px_30px_-20px_rgb(201_163_95/0.7)]",
         "focus-visible:ring-3 focus-visible:ring-electric/30 focus-visible:outline-none active:scale-[0.99]",
-        selected ? "border-electric bg-electric/[0.06] shadow-[0_14px_30px_-20px_rgb(56_103_255/0.7)]" : "border-input",
+        selected ? "border-electric bg-electric/[0.06] shadow-[0_14px_30px_-20px_rgb(201_163_95/0.7)]" : "border-input",
       )}
     >
       <span
         aria-hidden="true"
         className={cn(
           "flex size-7 shrink-0 items-center justify-center rounded-lg border text-xs font-semibold tabular-nums transition",
-          selected ? "border-electric bg-electric text-white" : "border-border text-steel-600 group-hover:border-electric/50",
+          selected ? "border-electric bg-electric text-navy" : "border-border text-steel-600 group-hover:border-electric/50",
         )}
       >
         {selected ? <Check className="size-3.5" /> : index + 1}
@@ -653,7 +653,7 @@ export function ContactForm() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-electric px-7 text-sm font-medium text-white shadow-[0_8px_24px_-8px_rgb(56_103_255/0.6)] transition hover:bg-electric-400 focus-visible:ring-3 focus-visible:ring-electric/50 focus-visible:ring-offset-2 focus-visible:outline-none disabled:cursor-wait disabled:opacity-70"
+            className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-electric px-7 text-sm font-medium text-white shadow-[0_8px_24px_-8px_rgb(201_163_95/0.6)] transition hover:bg-electric-400 focus-visible:ring-3 focus-visible:ring-electric/50 focus-visible:ring-offset-2 focus-visible:outline-none disabled:cursor-wait disabled:opacity-70"
           >
             {isSubmitting ? (
               <>

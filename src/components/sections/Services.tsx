@@ -13,14 +13,14 @@ function ServiceCard({ service, detailed, index }: { service: Service; detailed:
       as="article"
       id={service.id}
       delay={(index % 3) * 0.06}
-      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-electric/30 hover:shadow-[0_30px_60px_-30px_rgb(56_103_255/0.35)]"
+      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-electric/30 hover:shadow-[0_30px_60px_-30px_rgb(201_163_95/0.35)]"
     >
       <div
         aria-hidden="true"
-        className="absolute -top-24 -right-24 size-48 rounded-full bg-electric/0 blur-3xl transition duration-500 group-hover:bg-electric/15"
+        className="absolute -top-24 -right-24 size-48 rounded-full bg-electric/0 blur-3xl transition duration-500 group-hover:bg-electric group-hover:text-navy/15"
       />
       <div className="relative flex items-center justify-between">
-        <span className="flex size-11 items-center justify-center rounded-xl bg-navy text-white transition group-hover:bg-electric">
+        <span className="flex size-11 items-center justify-center rounded-xl bg-navy text-white transition group-hover:bg-electric group-hover:text-navy">
           <Icon name={service.icon} className="size-5" />
         </span>
         <span className="font-mono text-sm tracking-wider text-steel-600">{service.number}</span>

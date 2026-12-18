@@ -126,7 +126,7 @@ export function loadCal(): Promise<CalApi> {
         theme: "light",
         layout: "month_view",
         hideEventTypeDetails: false,
-        cssVarsPerTheme: { light: { "cal-brand": "#3867ff" }, dark: { "cal-brand": "#3867ff" } },
+        cssVarsPerTheme: { light: { "cal-brand": "#c9a35f" }, dark: { "cal-brand": "#c9a35f" } },
       });
       attachAnalytics(api);
       resolve(api);

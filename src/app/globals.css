@@ -11,18 +11,18 @@
   --font-mono: var(--font-geist-mono);
   --font-heading: var(--font-geist-sans);
 
-  --color-navy: #0b1020;
-  --color-navy-800: #0f1629;
-  --color-navy-700: #151d35;
-  --color-charcoal: #111827;
-  --color-electric: #3867ff;
-  --color-electric-400: #5b84ff;
-  --color-electric-300: #8aa6ff;
-  --color-electric-600: #2448d8;
+  --color-navy: #0e0d0b;
+  --color-navy-800: #15130f;
+  --color-navy-700: #1f1c16;
+  --color-charcoal: #17150f;
+  --color-electric: #c9a35f;
+  --color-electric-400: #ddbd7e;
+  --color-electric-300: #e8d3a2;
+  --color-electric-600: #86672f;
   --color-steel-600: #6b7280;
-  --color-mist: #f5f7fb;
+  --color-mist: #f7f4ee;
   --color-steel: #9ca3af;
-  --color-slate-ink: #4b5468;
+  --color-slate-ink: #4f4a40;
 
   --color-ring: var(--ring);
   --color-input: var(--input);
@@ -83,10 +83,10 @@
   @keyframes node-glow {
     0%,
     100% {
-      box-shadow: 0 0 0 0 rgb(56 103 255 / 0);
+      box-shadow: 0 0 0 0 rgb(201 163 95 / 0);
     }
     50% {
-      box-shadow: 0 0 0 4px rgb(56 103 255 / 0.25);
+      box-shadow: 0 0 0 4px rgb(201 163 95 / 0.25);
     }
   }
 
@@ -130,45 +130,45 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #0b1020;
+  --foreground: #0e0d0b;
   --card: #ffffff;
-  --card-foreground: #0b1020;
+  --card-foreground: #0e0d0b;
   --popover: #ffffff;
-  --popover-foreground: #0b1020;
-  --primary: #3867ff;
+  --popover-foreground: #0e0d0b;
+  --primary: #c9a35f;
   --primary-foreground: #ffffff;
   --secondary: #f5f7fb;
-  --secondary-foreground: #0b1020;
+  --secondary-foreground: #0e0d0b;
   --muted: #f5f7fb;
   --muted-foreground: #4b5468;
-  --accent: #eef2ff;
-  --accent-foreground: #0b1020;
+  --accent: #f4ecdd;
+  --accent-foreground: #0e0d0b;
   --destructive: #dc2626;
-  --border: #e4e8f0;
+  --border: #e9e3d7;
   --input: #d7dce6;
-  --ring: #3867ff;
+  --ring: #c9a35f;
   --radius: 0.75rem;
 }
 
 .dark {
-  --background: #0b1020;
+  --background: #0e0d0b;
   --foreground: #ffffff;
   --card: #111827;
   --card-foreground: #ffffff;
-  --popover: #0f1629;
+  --popover: #15130f;
   --popover-foreground: #ffffff;
-  --primary: #3867ff;
+  --primary: #c9a35f;
   --primary-foreground: #ffffff;
-  --secondary: #151d35;
+  --secondary: #1f1c16;
   --secondary-foreground: #ffffff;
-  --muted: #151d35;
+  --muted: #1f1c16;
   --muted-foreground: #9ca3af;
-  --accent: #151d35;
+  --accent: #1f1c16;
   --accent-foreground: #ffffff;
   --destructive: #f87171;
   --border: rgb(255 255 255 / 10%);
   --input: rgb(255 255 255 / 16%);
-  --ring: #5b84ff;
+  --ring: #ddbd7e;
 }
 
 @layer base {
@@ -184,7 +184,7 @@
     font-feature-settings: "ss01", "cv11";
   }
   ::selection {
-    background: rgb(56 103 255 / 25%);
+    background: rgb(201 163 95 / 25%);
   }
   @media (prefers-reduced-motion: reduce) {
     html {
@@ -209,18 +209,18 @@
   }
   .bg-grid-light {
     background-image:
-      linear-gradient(to right, rgb(11 16 32 / 5%) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(11 16 32 / 5%) 1px, transparent 1px);
+      linear-gradient(to right, rgb(14 13 11 / 5%) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(14 13 11 / 5%) 1px, transparent 1px);
     background-size: 56px 56px;
   }
   .mask-fade-b {
     mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 40%, transparent 100%);
   }
   .glow-electric {
-    background: radial-gradient(closest-side, rgb(56 103 255 / 35%), transparent);
+    background: radial-gradient(closest-side, rgb(201 163 95 / 35%), transparent);
   }
   .text-gradient-electric {
-    background: linear-gradient(100deg, #8aa6ff 0%, #3867ff 55%, #5b84ff 100%);
+    background: linear-gradient(100deg, #f6e7bd 0%, #d9b46a 50%, #b48a46 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;

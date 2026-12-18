@@ -10,7 +10,7 @@ export const ctaVariants = cva(
     variants: {
       variant: {
         primary:
-          "bg-electric text-white shadow-[0_8px_24px_-8px_rgb(56_103_255/0.6)] hover:bg-electric-400 hover:shadow-[0_10px_30px_-8px_rgb(56_103_255/0.75)] focus-visible:ring-offset-navy",
+          "bg-electric text-navy shadow-[0_8px_24px_-8px_rgb(201_163_95/0.6)] hover:bg-electric-400 hover:shadow-[0_10px_30px_-8px_rgb(201_163_95/0.75)] focus-visible:ring-offset-navy",
         outlineDark:
           "border border-white/15 bg-white/5 text-white backdrop-blur hover:border-white/30 hover:bg-white/10 focus-visible:ring-offset-navy",
         outlineLight:

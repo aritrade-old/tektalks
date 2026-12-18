@@ -41,7 +41,7 @@ export function Industries({ showHeading = true, showLink = true, className }: I
               delay={(index % 4) * 0.05}
               className="group relative bg-white p-7 transition duration-300 hover:bg-mist"
             >
-              <span className="flex size-10 items-center justify-center rounded-lg border border-electric/20 bg-electric/[0.06] text-electric transition group-hover:bg-electric group-hover:text-white">
+              <span className="flex size-10 items-center justify-center rounded-lg border border-electric/20 bg-electric/[0.06] text-electric transition group-hover:bg-electric group-hover:text-navy group-hover:text-white">
                 <Icon name={industry.icon} className="size-5" />
               </span>
               <h3 className="mt-6 text-base leading-snug font-semibold text-navy">{industry.title}</h3>

@@ -27,7 +27,7 @@ export function EngagementModels() {
               className={cn(
                 "relative flex flex-col overflow-hidden rounded-3xl border p-8 transition duration-300 hover:-translate-y-1",
                 model.featured
-                  ? "dark border-electric/50 bg-navy text-white shadow-[0_40px_80px_-40px_rgb(56_103_255/0.6)]"
+                  ? "dark border-electric/50 bg-navy text-white shadow-[0_40px_80px_-40px_rgb(201_163_95/0.6)]"
                   : "border-border bg-mist/50 hover:border-electric/30 hover:bg-white hover:shadow-[0_30px_60px_-36px_rgb(11_16_32/0.3)]",
               )}
             >

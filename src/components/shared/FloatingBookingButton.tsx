@@ -58,7 +58,7 @@ export function FloatingBookingButton() {
         aria-label="Book a free 20-minute consultation"
         tabIndex={visible ? undefined : -1}
       >
-        <span className="flex size-8 items-center justify-center rounded-full bg-electric transition group-hover:bg-electric-400">
+        <span className="flex size-8 items-center justify-center rounded-full bg-electric transition group-hover:bg-electric group-hover:text-navy-400">
           <CalendarClock aria-hidden="true" className="size-4" />
         </span>
         <span>Free 20-Min Consultation</span>

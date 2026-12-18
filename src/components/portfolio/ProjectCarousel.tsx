@@ -55,7 +55,7 @@ export function ProjectCarousel({ projects, label }: { projects: ConceptProject[
             key={project.id}
             aria-roledescription="slide"
             aria-label={`${i + 1} of ${projects.length}: ${project.title}`}
-            className="group w-[88%] shrink-0 snap-start overflow-hidden rounded-3xl border border-border bg-white shadow-[0_30px_70px_-45px_rgb(11_16_32/0.45)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_40px_80px_-40px_rgb(56_103_255/0.45)] sm:w-[70%] lg:w-[48%]"
+            className="group w-[88%] shrink-0 snap-start overflow-hidden rounded-3xl border border-border bg-white shadow-[0_30px_70px_-45px_rgb(11_16_32/0.45)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_40px_80px_-40px_rgb(201_163_95/0.45)] sm:w-[70%] lg:w-[48%]"
           >
             <div className="relative bg-mist p-3 sm:p-4">
               <div className="transition duration-500 group-hover:scale-[1.015]">

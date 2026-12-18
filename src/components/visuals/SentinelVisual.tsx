@@ -12,26 +12,26 @@ const nodes = [
 /** Abstract session-security illustration: layered shield, monitored sessions and a flagged anomaly. */
 export function SentinelVisual() {
   return (
-    <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-white/10 bg-[radial-gradient(ellipse_at_center,#14204a_0%,#0b1020_70%)]">
+    <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-white/10 bg-[radial-gradient(ellipse_at_center,#14204a_0%,#0e0d0b_70%)]">
       <div aria-hidden="true" className="bg-grid absolute inset-0 opacity-50" />
       <svg viewBox="0 0 420 320" className="absolute inset-0 size-full" role="img" aria-label="Illustration of layered session security monitoring network activity">
         <defs>
           <radialGradient id="sl-core" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#3867FF" stopOpacity="0.55" />
-            <stop offset="100%" stopColor="#3867FF" stopOpacity="0" />
+            <stop offset="0%" stopColor="#c9a35f" stopOpacity="0.55" />
+            <stop offset="100%" stopColor="#c9a35f" stopOpacity="0" />
           </radialGradient>
           <linearGradient id="sl-line" x1="0" x2="1">
-            <stop offset="0%" stopColor="#8AA6FF" stopOpacity="0" />
-            <stop offset="50%" stopColor="#8AA6FF" stopOpacity="0.7" />
-            <stop offset="100%" stopColor="#8AA6FF" stopOpacity="0" />
+            <stop offset="0%" stopColor="#e8d3a2" stopOpacity="0" />
+            <stop offset="50%" stopColor="#e8d3a2" stopOpacity="0.7" />
+            <stop offset="100%" stopColor="#e8d3a2" stopOpacity="0" />
           </linearGradient>
         </defs>
 
         {nodes.map((node, index) => (
           <g key={index}>
             <line x1={node.x} y1={node.y} x2="210" y2="160" stroke="url(#sl-line)" strokeWidth="1" />
-            <circle cx={node.x} cy={node.y} r="4" fill={index === 5 ? "#F87171" : "#8AA6FF"} />
-            <circle cx={node.x} cy={node.y} r="9" fill="none" stroke={index === 5 ? "#F87171" : "#8AA6FF"} strokeOpacity="0.3" />
+            <circle cx={node.x} cy={node.y} r="4" fill={index === 5 ? "#F87171" : "#e8d3a2"} />
+            <circle cx={node.x} cy={node.y} r="9" fill="none" stroke={index === 5 ? "#F87171" : "#e8d3a2"} strokeOpacity="0.3" />
           </g>
         ))}
 
@@ -43,7 +43,7 @@ export function SentinelVisual() {
             cy="160"
             r={radius}
             fill="none"
-            stroke="#3867FF"
+            stroke="#c9a35f"
             strokeOpacity={0.25 + index * 0.2}
             strokeWidth="1.2"
             strokeDasharray={index === 0 ? "4 6" : index === 1 ? "2 4" : undefined}
@@ -61,8 +61,8 @@ export function SentinelVisual() {
 
         <path
           d="M210 128 l26 10 v20 c0 18 -11 30 -26 36 c-15 -6 -26 -18 -26 -36 v-20 z"
-          fill="#0B1020"
-          stroke="#8AA6FF"
+          fill="#0e0d0b"
+          stroke="#e8d3a2"
           strokeWidth="1.6"
         />
         <path d="M199 160 l8 8 l15 -16" fill="none" stroke="#FFFFFF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />

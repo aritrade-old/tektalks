@@ -111,7 +111,7 @@ export function Trailer({ className }: { className?: string }) {
   return (
     <div ref={ref} className={cn("w-full", className)}>
       <div
-        className="group relative aspect-video w-full overflow-hidden rounded-3xl border border-white/10 bg-[#07090f] shadow-[0_60px_120px_-50px_rgb(56_103_255/0.55)]"
+        className="group relative aspect-video w-full overflow-hidden rounded-3xl border border-white/10 bg-[#07090f] shadow-[0_60px_120px_-50px_rgb(201_163_95/0.55)]"
         role="region"
         aria-roledescription="video"
         aria-label="RevEx capabilities trailer"
@@ -279,7 +279,7 @@ export function Trailer({ className }: { className?: string }) {
         <button
           type="button"
           onClick={toggle}
-          className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white text-navy transition hover:bg-electric hover:text-white focus-visible:ring-3 focus-visible:ring-electric/50 focus-visible:outline-none"
+          className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white text-navy transition hover:bg-electric hover:text-navy focus-visible:ring-3 focus-visible:ring-electric/50 focus-visible:outline-none"
           aria-label={ended ? "Replay trailer" : playing ? "Pause trailer" : "Play trailer"}
         >
           {ended ? (

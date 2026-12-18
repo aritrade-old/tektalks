@@ -3,12 +3,39 @@ import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
+// The onyx & gold RevEx icon (source: social/icon/gen_icon.py): a gold R with a growth arrow rising off it.
 export function LogoMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 32 32" aria-hidden="true" className={cn("size-8", className)}>
-      <rect width="32" height="32" rx="8" fill="#3867FF" />
-      <path d="M9 23V9h7.2a4.6 4.6 0 0 1 1.3 9L23 23h-3.9l-4.9-4.6H12.4V23H9Zm3.4-7.4h3.7a1.9 1.9 0 0 0 0-3.8h-3.7v3.8Z" fill="#fff" />
-      <path d="M21 9h3l-2.2 3.4-1.5-2.3L21 9Z" fill="#8AA6FF" />
+    <svg viewBox="0 0 1024 1024" aria-hidden="true" className={cn("size-8", className)}>
+      <defs>
+        <radialGradient id="rvx-onyx" cx=".3" cy=".22" r="1.05">
+          <stop offset="0" stopColor="#26231d" />
+          <stop offset=".55" stopColor="#121110" />
+          <stop offset="1" stopColor="#060605" />
+        </radialGradient>
+        <linearGradient id="rvx-gold" gradientUnits="userSpaceOnUse" x1="250" y1="180" x2="820" y2="800">
+          <stop offset="0" stopColor="#FBEFC9" />
+          <stop offset=".38" stopColor="#E2C27F" />
+          <stop offset=".7" stopColor="#B8904F" />
+          <stop offset="1" stopColor="#8A6A35" />
+        </linearGradient>
+        <clipPath id="rvx-clip">
+          <rect x="0" y="266" width="1024" height="496" />
+        </clipPath>
+      </defs>
+      <rect width="1024" height="1024" rx="228" fill="url(#rvx-onyx)" />
+      <rect x="34" y="34" width="956" height="956" rx="198" fill="none" stroke="url(#rvx-gold)" strokeOpacity=".55" strokeWidth="14" />
+      <g transform="translate(-46,22)">
+        <g clipPath="url(#rvx-clip)" fill="none" stroke="url(#rvx-gold)" strokeWidth="100" strokeLinejoin="miter">
+          <path d="M378 266 V762" />
+          <path d="M378 316 H548 A124 124 0 0 1 548 564 H428" />
+          <path d="M500 556 L760 846" />
+        </g>
+        <g fill="none" stroke="url(#rvx-gold)" strokeWidth="40" strokeLinejoin="miter">
+          <path d="M712 330 L812 230" />
+          <path d="M738 216 H826 V304" />
+        </g>
+      </g>
     </svg>
   );
 }

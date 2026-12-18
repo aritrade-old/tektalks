@@ -74,7 +74,7 @@ export function ProcessTimeline({ steps }: { steps: ProcessStep[] }) {
                   className={cn(
                     "relative z-10 flex size-11 shrink-0 items-center justify-center rounded-full border font-mono text-xs transition sm:size-10",
                     selected
-                      ? "border-electric bg-electric text-white"
+                      ? "border-electric bg-electric text-navy"
                       : done
                         ? "border-electric/40 bg-navy text-electric-300"
                         : "border-white/15 bg-navy text-steel",

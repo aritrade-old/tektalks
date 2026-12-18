@@ -83,7 +83,7 @@ export function OperatingModels() {
           <Reveal
             as="article"
             delay={0.06}
-            className="dark relative flex flex-col overflow-hidden rounded-3xl border border-electric/50 bg-navy p-8 text-white shadow-[0_40px_80px_-40px_rgb(56_103_255/0.6)] sm:p-10"
+            className="dark relative flex flex-col overflow-hidden rounded-3xl border border-electric/50 bg-navy p-8 text-white shadow-[0_40px_80px_-40px_rgb(201_163_95/0.6)] sm:p-10"
           >
             <div aria-hidden="true" className="bg-grid absolute inset-0 opacity-40" />
             <div aria-hidden="true" className="glow-electric absolute -top-24 -right-24 size-72 opacity-60" />
