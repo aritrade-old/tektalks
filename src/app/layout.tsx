@@ -6,6 +6,7 @@ import { SiteTracking } from "@/components/analytics/SiteTracking";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { FloatingBookingButton } from "@/components/shared/FloatingBookingButton";
+import { FloatingWhatsApp } from "@/components/shared/FloatingWhatsApp";
 import { JsonLd } from "@/components/shared/JsonLd";
 import { founder } from "@/config/founder";
 import { siteConfig, liveSocialProfiles } from "@/config/site";
@@ -126,6 +127,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </main>
         <Footer />
         <FloatingBookingButton />
+        <FloatingWhatsApp />
         <SiteTracking />
         <Analytics gaId={siteConfig.gaId} />
         <JsonLd data={organizationJsonLd} />

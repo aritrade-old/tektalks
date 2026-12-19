@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { CalendarClock, Globe, ShieldCheck } from "lucide-react";
 
 import { CtaLink } from "@/components/shared/CtaLink";
@@ -5,7 +6,7 @@ import { PipelineVisual } from "@/components/visuals/PipelineVisual";
 import { bookingCta } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
 
-const audiences = ["Startups & SaaS", "Local businesses", "E-commerce brands", "Agencies", "B2B services"];
+const audiences = ["Local businesses", "Startups & SaaS", "E-commerce brands", "Agencies", "B2B services"];
 
 export function Hero() {
   return (
@@ -68,7 +69,13 @@ export function Hero() {
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
             {audiences.map((item) => (
               <li key={item} className="text-sm font-medium tracking-wide text-white/80">
-                {item}
+                {item === "Local businesses" ? (
+                  <Link href="/local-businesses" className="text-electric-300 underline decoration-electric-300/40 underline-offset-4 hover:text-white">
+                    {item} →
+                  </Link>
+                ) : (
+                  item
+                )}
               </li>
             ))}
           </ul>

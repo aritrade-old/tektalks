@@ -5,9 +5,10 @@
  */
 import { HearthCrumb, HotelSolenne, OsteriaBrava, VelvetVow } from "@/components/portfolio/ConceptSitesHospitality";
 import { AnniversarySite, OpenWhenSite, ProposalSite, WeddingSite } from "@/components/portfolio/ConceptSitesPersonal";
+import { Dermalume, ForgeStrength, KesariyaWeaves, MirrorMane, MonsoonBean } from "@/components/portfolio/ConceptSitesLocal";
 import { cn } from "@/lib/utils";
 
-export type SiteKey = "ledgerly" | "brightsmile" | "ember" | "aurelia" | "velvet" | "brava" | "solenne" | "hearth" | "proposal" | "anniversary" | "wedding" | "openwhen";
+export type SiteKey = "ledgerly" | "brightsmile" | "ember" | "aurelia" | "velvet" | "brava" | "solenne" | "hearth" | "proposal" | "anniversary" | "wedding" | "openwhen" | "monsoon" | "forge" | "kesariya" | "dermalume" | "mirrormane";
 
 function Stars({ className }: { className?: string }) {
   return <span className={cn("tracking-[0.15em]", className)}>★★★★★</span>;
@@ -535,6 +536,16 @@ export function ConceptSite({ site }: { site: SiteKey }) {
       return <WeddingSite />;
     case "openwhen":
       return <OpenWhenSite />;
+    case "monsoon":
+      return <MonsoonBean />;
+    case "forge":
+      return <ForgeStrength />;
+    case "kesariya":
+      return <KesariyaWeaves />;
+    case "dermalume":
+      return <Dermalume />;
+    case "mirrormane":
+      return <MirrorMane />;
   }
 }
 
@@ -551,4 +562,9 @@ export const siteUrls: Record<SiteKey, string> = {
   anniversary: "tenyearsofus.com",
   wedding: "priya-weds-arjun.com",
   openwhen: "openwhen-noah.love",
+  monsoon: "monsoonbean.cafe",
+  forge: "forgestrength.club",
+  kesariya: "kesariyaweaves.in",
+  dermalume: "dermalume.clinic",
+  mirrormane: "mirrorandmane.salon",
 };
